@@ -9,7 +9,7 @@ let letras = ["a", "b", "a", "c", "a"];
 let contador = 0;
 
 for (let i = 0; i < letras.length; i++) {
-  if (letras[i] = "a") {
+  if (letras[i] == "a") {
     contador++;
   }
 }
